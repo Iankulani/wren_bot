@@ -99,7 +99,6 @@ cd wren_bot
 ```bash
 python wren_bot.py
 ```
-  
 
 # 🌠 Star History
 
