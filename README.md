@@ -89,7 +89,6 @@ The AWESOME WREN BOT is designed exclusively for:
 
 Users are responsible for complying with all applicable laws and obtaining proper authorization before testing any system.
 
-
 # How to clone the repo
 ```bash
 git clone https://github.com/Iankulani/wren_bot.git
