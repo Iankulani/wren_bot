@@ -1,6 +1,6 @@
 # wren_bot
 
-<img width="1536" height="924" alt="wren" src="https://github.com/user-attachments/assets/f107cb37-a8a7-4e47-8422-5266be0590fa" />
+<img width="360" height="360" alt="wren" src="https://github.com/user-attachments/assets/f107cb37-a8a7-4e47-8422-5266be0590fa" />
 
 [![GitHub stars](https://img.shields.io/github/stars/Iankulani/wren_bot?style=for-the-badge&logo=github)](https://github.com/Iankulani/wren_bot/stargazers)
 [![GitHub forks](https://img.shields.io/github/forks/Iankulani/wren_bot?style=for-the-badge&logo=github)](https://github.com/Iankulani/wren_bot/network)
